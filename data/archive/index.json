@@ -1,6 +1,23 @@
 {
  "editions": [
   {
+   "id": "2026-11-22",
+   "date": "2026-11-22",
+   "titles": [
+    "The Happy Pod: The 'amazing’ device that controls Tourette's",
+    "7pm ET, November 21 | The latest headlines from NPR",
+    "AI Stocks Tumble, Permitting Reform Bill Clears Senate, Confusion Over Medicaid Cuts",
+    "Have you ever seen a whale?",
+    "How to see this week's eclipse (and the next big one)",
+    "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
+    "Russia-bound ship attacked in Gulf of Finland",
+    "Will COP31 end with a new global climate deal?",
+    "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest",
+    "Trump orders federal contractors to check with White House before responding to Congress",
+    "What did Xi Jinping get from the bear hug with Trump at the Shenzhen summit?"
+   ]
+  },
+  {
    "id": "2026-11-21",
    "date": "2026-11-21",
    "titles": [
