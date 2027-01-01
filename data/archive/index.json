@@ -1,6 +1,23 @@
 {
  "editions": [
   {
+   "id": "2027-01-01",
+   "date": "2027-01-01",
+   "titles": [
+    "Dozens killed in Kashmir avalanche",
+    "8pm ET, December 31 | The latest headlines from NPR",
+    "Cuba Cracks Down On Dissidents, Russia-Ukraine Ceasefire, California Storm",
+    "Why can alcohol make you anxious?",
+    "Are Trump and AI driving a nuclear power boom?",
+    "Trump raises US auto tariffs on Canada in trade war escalation",
+    "'The toughest year for Cubans' - BBC reports from Havana",
+    "At least 60 dead after avalanche buries Kashmir village",
+    "Trump signs legislation to ban Chinese cars from US market",
+    "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "In Greece, efforts grow to revive the craft of traditional wooden boat-building"
+   ]
+  },
+  {
    "id": "2026-12-31",
    "date": "2026-12-31",
    "titles": [
